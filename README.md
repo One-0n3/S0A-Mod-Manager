@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/One-0n3/S0A-Mod-Manager/releases/latest"><b>DOWNLOAD LATEST</b></a>
   &nbsp;|&nbsp; <a href="https://github.com/One-0n3/S0A-Mod-Manager/releases">CHANGELOG</a>
-  &nbsp;|&nbsp; <a href="#troubleshooting">TROUBLESHOOTING</a>
+  &nbsp;|&nbsp; <a href="https://discord.com/invite/x6eD7E5N7U">TROUBLESHOOTING</a>
 </p>
 
 Install, order, switch off and remove mods for **Tom Clancy's Ghost Recon Breakpoint**. One exe, no unpacking of game archives, no manual repacking.
