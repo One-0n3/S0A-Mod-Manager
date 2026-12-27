@@ -3,6 +3,7 @@
 <p align="center">
   <a href="https://github.com/One-0n3/S0A-Mod-Manager/releases/latest"><b>DOWNLOAD LATEST</b></a>
   &nbsp;|&nbsp; <a href="https://github.com/One-0n3/S0A-Mod-Manager/releases">CHANGELOG</a>
+  &nbsp;|&nbsp; <a href="S0A_Mod_Manager_Guide.pdf">PLAYER GUIDE (PDF)</a>
   &nbsp;|&nbsp; <a href="https://discord.com/invite/x6eD7E5N7U">TROUBLESHOOTING</a>
 </p>
 
@@ -29,6 +30,8 @@ Install, order, switch off and remove mods for **Tom Clancy's Ghost Recon Breakp
 4. Close the game, drop a mod into **Install** and confirm.
 
 Requires 64-bit Windows and the PC version of the game.
+
+Every view and button is explained in the [player guide (PDF)](S0A_Mod_Manager_Guide.pdf).
 
 ## How it works
 
